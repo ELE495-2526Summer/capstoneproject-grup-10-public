@@ -6,8 +6,9 @@ An autonomous robot that navigates a scaled basketball court, locates itself,
 aims at a fixed basket, and launches ping-pong balls to score points — with no
 human control during the run.
 
+
 <!-- Replace the line below with a real photo of the finished robot -->
-![Final Product](media/final_product.jpg)
+![Final Product](<img width="1126" height="2000" alt="WhatsApp Image 2026-07-24 at 22 50 12" src="https://github.com/user-attachments/assets/bf6460df-f402-4e73-a0e1-f88c3302c404" />)
 
 **Demo video:** <!-- Paste your YouTube (unlisted) link here --> [Watch the demo](https://youtu.be/XXXXXXXXXXX)
 
@@ -57,13 +58,11 @@ live position over a WiFi socket.
 
 - Raspberry Pi 5 (main controller)
 - Arduino Uno + WiFi (ESP8266) — basket subsystem
-- L298N motor driver (tank / drive motors)
-- BTS7960B motor driver (flywheel motors)
+- BTS7960B motor drivers (flywheel motors & tank / drive motors)
 - 2 x Force-Up 12V DC motors (flywheel), 45 degree launch angle
 - BNO055 9-axis IMU (heading)
 - VL53L0X time-of-flight distance sensor
-- 2 x SG90 servos (ball feed)
-- IR sensor (basket scoring detection)
+- BEAM sensor (basket scoring detection)
 - Power: 3S LiPo (11.1V) for motors, USB-C power bank for the Raspberry Pi,
   2S LiPo for the Arduino subsystem
 
@@ -144,7 +143,7 @@ docs/
 ## Team
 
 - Betül Çapar
-- S. Efe Cansaran
+- Süleyman Efe Cansaran
 - Yiğit Tengir
 - Mehmet Çavuşoğlu
 
