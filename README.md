@@ -8,8 +8,7 @@ human control during the run.
 
 
 <!-- Replace the line below with a real photo of the finished robot -->
-![Final Product](<img width="1080" height="1918" alt="final_product" src="https://github.com/user-attachments/assets/c2996ae0-265b-4c90-8e71-1ab74cb4a78f" />
- )
+<img src="https://github.com/user-attachments/assets/c2996ae0-265b-4c90-8e71-1ab74cb4a78f" alt="Final Product" width="450" />
 
 **Demo video:** <!-- Paste your YouTube (unlisted) link here --> [Watch the demo](https://youtu.be/XXXXXXXXXXX)
 
