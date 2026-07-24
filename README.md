@@ -8,7 +8,8 @@ human control during the run.
 
 
 <!-- Replace the line below with a real photo of the finished robot -->
-![Final Product](<img width="1126" height="2000" alt="WhatsApp Image 2026-07-24 at 22 50 12" src="https://github.com/user-attachments/assets/bf6460df-f402-4e73-a0e1-f88c3302c404" />)
+![Final Product](<img width="1126" height="2000" alt="WhatsApp Image 2026-07-24 at 22 50 12" src="https://github.com/user-attachments/assets/b697696e-710f-4dca-82a8-adea6fee3c78" />
+)
 
 **Demo video:** <!-- Paste your YouTube (unlisted) link here --> [Watch the demo](https://youtu.be/XXXXXXXXXXX)
 
@@ -133,11 +134,6 @@ media/
   final_product.jpg
   ...              # Additional photos / screenshots
 
-docs/
-  Final_Paper.pdf
-  Report1.pdf
-  Report2.pdf
-  Poster.pdf
 ```
 
 ## Team
