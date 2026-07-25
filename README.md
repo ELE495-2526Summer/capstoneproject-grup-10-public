@@ -10,7 +10,7 @@ human control during the run.
 <!-- Replace the line below with a real photo of the finished robot -->
 <img src="final_product.jpg" alt="Final Product" width="450" />
 
-**Demo video:** <!-- Paste your YouTube (unlisted) link here --> [Watch the demo](https://youtu.be/XXXXXXXXXXX)
+**Demo video:** (https://youtu.be/_hstCWNtYZ4?si=xluzFR78rO0vYJ2v)
 
 ## Table of Contents
 
